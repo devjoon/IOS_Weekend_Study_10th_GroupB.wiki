@@ -220,6 +220,6 @@ do {
     
 ## 📖참고문서
 [🍎 swift 공식문서 Optional](https://developer.apple.com/documentation/swift/optional)  
-[🍏 swift 공식문서 Error Handling](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/errorhandling/)
-[🍎 swift 공식문서 enumerated](https://developer.apple.com/documentation/swift/array/enumerated())
-[🍏 swift 공식문서 compactMap](https://developer.apple.com/documentation/swift/sequence/compactmap(_:))
+[🍏 swift 공식문서 Error Handling](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/errorhandling/)<br>
+[🍎 swift 공식문서 enumerated](https://developer.apple.com/documentation/swift/array/enumerated())<br>
+[🍏 swift 공식문서 compactMap](https://developer.apple.com/documentation/swift/sequence/compactmap(_:))<br>

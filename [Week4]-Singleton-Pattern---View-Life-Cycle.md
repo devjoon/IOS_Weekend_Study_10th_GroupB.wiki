@@ -10,6 +10,8 @@
 <summary> ViewController 전환 시 호출되는 Life Cycle 관련 메서드를 확인해봅시다.</summary>
     
 
+![](https://docs-assets.developer.apple.com/published/998efc4248/renderedDark2x-1683733156.png)
+
     
 </details>
 

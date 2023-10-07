@@ -17,7 +17,7 @@ DIP (Dependency Inversion Principle)
 
 ---
 
-기존 사전과제 코드는 객체지향으로 구성하지 않음. SRP를 기반으로 사전과제 틀만 새로 작성하도록 함
+기존 사전과제 코드를 SRP 기반으로 사전과제 틀만 새로 작성하도록 하였다.
 
 > Contact.swift
 ```swift
